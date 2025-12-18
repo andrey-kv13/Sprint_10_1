@@ -1,0 +1,12 @@
+# Selenium WebDriver
+selenium>=4.15.0
+
+# Pytest
+pytest>=7.4.0
+
+# Allure отчеты
+allure-pytest>=2.13.0
+
+# Дополнительные утилиты
+webdriver-manager>=4.0.0
+
